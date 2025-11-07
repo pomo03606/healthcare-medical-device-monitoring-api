@@ -1,0 +1,84 @@
+{
+  "devices": {
+    "cardiac_monitors": [
+      {
+        "id": "CARD_001",
+        "name": "Cardiac Monitor Unit 1", 
+        "location": "ICU Room 101",
+        "ip_address": "192.168.1.100",
+        "port": 8080,
+        "type": "cardiac",
+        "manufacturer": "MedTech Solutions",
+        "model": "CM-2000"
+      },
+      {
+        "id": "CARD_002",
+        "name": "Cardiac Monitor Unit 2",
+        "location": "ICU Room 102", 
+        "ip_address": "192.168.1.101",
+        "port": 8080,
+        "type": "cardiac",
+        "manufacturer": "MedTech Solutions",
+        "model": "CM-2000"
+      }
+    ],
+    "vital_signs_monitors": [
+      {
+        "id": "VITAL_001",
+        "name": "Vital Signs Monitor 1",
+        "location": "Emergency Room 1",
+        "ip_address": "192.168.1.200", 
+        "port": 8081,
+        "type": "vital_signs",
+        "manufacturer": "HealthMonitor Inc",
+        "model": "VM-500"
+      }
+    ],
+    "pulse_oximeters": [
+      {
+        "id": "PULSE_001",
+        "name": "Pulse Oximeter 1",
+        "location": "Ward A Room 205",
+        "ip_address": "192.168.1.300",
+        "port": 8082, 
+        "type": "pulse_oximeter",
+        "manufacturer": "OxyTech",
+        "model": "PO-100"
+      }
+    ]
+  },
+  "patients": [
+    {
+      "id": "PAT001",
+      "name": "John Doe",
+      "age": 45,
+      "gender": "M",
+      "room": "ICU Room 101",
+      "assigned_devices": ["CARD_001", "VITAL_001"]
+    },
+    {
+      "id": "PAT002", 
+      "name": "Jane Smith",
+      "age": 38,
+      "gender": "F",
+      "room": "ICU Room 102",
+      "assigned_devices": ["CARD_002"]
+    }
+  ],
+  "alert_contacts": [
+    {
+      "role": "Primary Nurse",
+      "name": "Nurse Johnson",
+      "email": "nurse.johnson@hospital.com",
+      "phone": "+1-555-0123",
+      "priority": 1
+    },
+    {
+      "role": "Attending Physician", 
+      "name": "Dr. Smith",
+      "email": "dr.smith@hospital.com",
+      "phone": "+1-555-0124",
+      "priority": 2
+    }
+  ]
+}
